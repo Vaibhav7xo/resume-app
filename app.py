@@ -16,4 +16,4 @@ def home():
         cur.execute("SELECT count(*) FROM visits")
         n = cur.fetchone()[0]
     conn.close()
-    return f"<h1>Vaibhav Sonawane</h1><p>Cloud Operations. Visits: {n}</p>"
+    return f"<h1>Vaibhav Sonawane</h1><p>AWS certified Cloud Operations. Visits: {n}</p>"
